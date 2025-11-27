@@ -1,0 +1,568 @@
+@media print,
+(max-width: 959px)
+{
+    /*-------------------
+        Global styles
+    -------------------*/
+    :root
+    {
+        --cont_padding: 15px;
+        --font_size_title_b: 60px;
+        --font_size_title: 30px;
+        --block_head_offset: 40px;
+        --block_head_offset_s: 25px;
+        --block_padding: 25px;
+        --outside_gap: 80px;
+        --inner_gap_b: 20px;
+        --inner_gap_m: 20px;
+    }
+
+
+
+    /*------------
+        Header
+    ------------*/
+    header .top
+    {
+        font-size: 24px;
+    }
+
+
+    header .logo,
+    header .lgo img
+    {
+        width: 69px;
+        height: 57px;
+    }
+
+
+    header .mob_menu_btn .icon
+    {
+        width: 69px;
+        height: 23px;
+    }
+
+
+
+    /*----------------
+        Typography
+    ----------------*/
+    .text_block
+    {
+        font-size: var(--font_size_s);
+        line-height: calc(100% + 6px);
+    }
+
+
+    .text_block .big
+    {
+        font-size: var(--font_size);
+        line-height: calc(100% + 4px);
+    }
+
+
+    .text_block > *
+    {
+        margin-bottom: 10px;
+    }
+
+
+
+    /*-------------------
+        First section
+    -------------------*/
+    .first_section .data
+    {
+        min-height: 524px;
+    }
+
+
+    .first_section .title span
+    {
+        margin-top: 0;
+    }
+
+
+    .first_section .desc
+    {
+        font-size: var(--font_size_s);
+        line-height: calc(100% + 6px);
+    }
+
+
+    .first_section .desc br
+    {
+        display: none;
+    }
+
+
+    .first_section .image
+    {
+        height: 400px;
+    }
+
+
+
+    /*----------------
+        About info
+    ----------------*/
+    .about_info .data
+    {
+        width: 100%;
+        padding-inline: 0;
+
+        border: none;
+    }
+
+
+    .about_info .image
+    {
+        width: 100%;
+        padding-inline: 40px;
+
+        border: none;
+    }
+
+
+    .about_info .image:before
+    {
+        position: absolute;
+        top: 0;
+        left: 50%;
+
+        display: block;
+
+        width: 100vw;
+        height: 1px;
+
+        content: '';
+        transform: translateX(-50%);
+
+        background: rgba(154, 178, 139, .20);
+    }
+
+
+    .about_info .image img
+    {
+        width: 250px;
+    }
+
+
+    .about_info .author
+    {
+        font-size: var(--font_size_s);
+        line-height: calc(100% + 3px);
+    }
+
+
+
+    /*---------
+        Why
+    ---------*/
+    .why .grid_row
+    {
+        --count_per_line: 1;
+    }
+
+
+    .why .item
+    {
+        order: 1;
+
+        min-height: 250px;
+    }
+
+
+    .why .item:nth-child(4),
+    .why .item:nth-child(8)
+    {
+        order: 3;
+    }
+
+
+    .why .item.empty
+    {
+        display: none;
+    }
+
+
+    .why .item .name
+    {
+        font-size: var(--font_size);
+        line-height: calc(100% + 4px);
+    }
+
+
+    .why .item .desc
+    {
+        font-size: var(--font_size_s);
+        line-height: calc(100% + 6px);
+    }
+
+
+    .why .image
+    {
+        order: 2;
+
+        height: 250px;
+    }
+
+
+
+    /*------------------
+        Need to know
+    ------------------*/
+    .need_to_know .section .info
+    {
+        width: 100%;
+        min-height: 0;
+    }
+
+
+    .need_to_know .section .title
+    {
+        font-size: 26px;
+        line-height: calc(100% + 18px);
+    }
+
+
+    .need_to_know .section .text_block
+    {
+        margin-bottom: var(--block_padding);
+    }
+
+
+    .need_to_know .section .image
+    {
+        width: 100%;
+        height: 215px;
+        margin-top: var(--block_padding);
+    }
+
+
+
+    /*------------------
+        For everyone
+    ------------------*/
+    .for_everyone .grid_row
+    {
+        --count_per_line: 1;
+    }
+
+
+    .for_everyone .item .name
+    {
+        font-size: var(--font_size);
+        line-height: calc(100% + 4px);
+    }
+
+
+    .for_everyone .item .desc
+    {
+        font-size: var(--font_size_s);
+        line-height: calc(100% + 6px);
+    }
+
+
+
+    /*-------------
+        Gallery
+    -------------*/
+    .gallery .head
+    {
+        margin-bottom: var(--inner_gap);
+    }
+
+
+    .gallery .head .block_head
+    {
+        width: 100%;
+    }
+
+
+    .gallery .head .block_head br
+    {
+        display: none;
+    }
+
+
+    .gallery .head .swiper-controls
+    {
+        margin-top: 40px;
+    }
+
+
+    .gallery .swiper-slide
+    {
+        width: 350px;
+    }
+
+
+    .gallery .item
+    {
+        gap: var(--inner_gap_s);
+    }
+
+
+    .gallery .item .thumb
+    {
+        height: 300px;
+    }
+
+
+
+    /*----------
+        Team
+    ----------*/
+    .team .info
+    {
+        margin-bottom: var(--inner_gap);
+
+        gap: 40px;
+    }
+
+
+    .team .swiper-slide
+    {
+        width: 290px;
+    }
+
+
+
+    /*----------------
+        Advantages
+    ----------------*/
+    .advantages .block_head .title
+    {
+        width: 300px;
+    }
+
+
+    .advantages .block_head .desc
+    {
+        width: 275px;
+    }
+
+
+    .advantages .grid_row
+    {
+        --count_per_line: 1;
+    }
+
+
+    .advantages .item .desc,
+    .advantages .question .desc
+    {
+        font-size: var(--font_size_s);
+        line-height: calc(100% + 6px);
+    }
+
+
+    .advantages .image
+    {
+        height: 350px;
+    }
+
+
+
+    /*--------------
+        Articles
+    --------------*/
+    .articles .block_head .desc
+    {
+        width: 100%;
+    }
+
+
+    .articles .block_head .desc br
+    {
+        display: none;
+    }
+
+
+    .articles .swiper-controls
+    {
+        position: relative;
+        bottom: 0;
+
+        margin-bottom: var(--inner_gap);
+    }
+
+
+    .articles .swiper-slide
+    {
+        width: 290px;
+    }
+
+
+    .articles .article .desc
+    {
+        font-size: var(--font_size_s);
+        line-height: calc(100% + 6px);
+    }
+
+
+
+    /*-------------------
+        Contacts info
+    -------------------*/
+    .contacts_info .cont
+    {
+        padding-block: 0;
+    }
+
+
+    .contacts_info .cont:before,
+    .contacts_info .cont:after
+    {
+        position: absolute;
+        bottom: 0;
+        left: var(--cont_padding);
+
+        display: block;
+
+        width: 1px;
+        height: 100%;
+
+        content: '';
+
+        background: var(--primary_color);
+    }
+
+
+    .contacts_info .cont:after
+    {
+        right: var(--cont_padding);
+        left: auto;
+    }
+
+
+    .contacts_info .data
+    {
+        width: 100%;
+        margin: 0;
+    }
+
+
+    .contacts_info .map
+    {
+        position: relative;
+
+        width: 100%;
+        height: 380px;
+        margin-top: var(--inner_gap);
+
+        border: none;
+    }
+
+
+
+    /*------------
+        Footer
+    ------------*/
+    footer
+    {
+        margin-bottom: var(--cont_padding);
+    }
+
+
+    footer .grid_row
+    {
+        --offset_h: var(--zero_px);
+        --offset_v: var(--zero_px);
+        --count_per_line: 1;
+    }
+
+
+
+    footer .col
+    {
+        padding-block: var(--inner_gap);
+    }
+
+
+    footer .col + .col
+    {
+        border-top: 1px solid var(--primary_color);
+    }
+
+
+
+    footer .logo
+    {
+        width: 100%;
+    }
+
+
+    footer .logo img
+    {
+        width: 69px;
+        height: 57px;
+        margin-inline: auto;
+    }
+
+
+
+    footer .menu
+    {
+        display: none;
+    }
+
+
+
+    footer .contacts
+    {
+        width: 100%;
+    }
+
+
+    footer .contacts + .contacts
+    {
+        margin-bottom: 40px;
+    }
+
+
+
+    footer .copyright
+    {
+        order: 2;
+
+        padding-top: 0;
+    }
+
+
+
+    footer .links
+    {
+        padding-bottom: var(--inner_gap_s);
+    }
+
+
+
+    /*-----------
+        PopUp
+    -----------*/
+    .modal
+    {
+        padding-block: 40px;
+        padding-inline: 35px;
+
+        --modal_width: 400px;
+    }
+
+
+    .modal_title span
+    {
+        font-size: 60px;
+    }
+
+
+    .modal_desc
+    {
+        width: 283px;
+        margin-top: 5px;
+
+        font-size: var(--font_size_s);
+        line-height: calc(100% + 6px);
+    }
+}

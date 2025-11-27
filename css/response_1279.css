@@ -1,0 +1,419 @@
+@media print,
+(max-width: 1279px)
+{
+    /*-------------------
+        Global styles
+    -------------------*/
+    :root
+    {
+        --cont_padding: 25px;
+        --custom_scroll_width: 5px;
+        --custom_scroll_height: 5px;
+        --block_padding: 40px;
+        --outside_gap: 100px;
+        --inner_gap_b: 30px;
+    }
+
+
+
+    /*------------
+        Header
+    ------------*/
+    header .cont
+    {
+        display: flex;
+        align-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+
+    header .logo
+    {
+        position: relative;
+        top: 0;
+        left: 0;
+
+        transform: none;
+    }
+
+
+    header .menu
+    {
+        display: none;
+    }
+
+
+    header .mob_menu_btn
+    {
+        display: flex;
+    }
+
+
+
+    /*----------------
+        Typography
+    ----------------*/
+    .text_block .big
+    {
+        font-size: var(--font_size_b);
+        line-height: calc(100% + 6px);
+    }
+
+
+
+    /*-------------------
+        First section
+    -------------------*/
+    .first_section
+    {
+        margin-bottom: var(--outside_gap);
+    }
+
+
+    .first_section .grid_row
+    {
+        --offset_h: var(--cont_padding);
+        --offset_v: var(--cont_padding);
+        --count_per_line: 1;
+    }
+
+
+    .first_section .image
+    {
+        height: 600px;
+    }
+
+
+
+    /*----------------
+        About info
+    ----------------*/
+    .about_info .grid_row
+    {
+        --offset_h: var(--zero_px);
+        --offset_v: var(--zero_px);
+    }
+
+
+    .about_info .image
+    {
+        order: 2;
+
+        width: 290px;
+        min-height: 0;
+        padding-block: 40px;
+        padding-inline: 0 40px;
+
+        border-left: none;
+    }
+
+
+    .about_info .data
+    {
+        width: calc(100% - 290px);
+        min-height: 0;
+        padding-block: 40px;
+        padding-inline: 40px 20px;
+
+        border-right: none;
+    }
+
+
+    .about_info .block_head
+    {
+        margin-right: 0;
+    }
+
+
+    .about_info .text_block
+    {
+        width: 451px;
+        max-width: 100%;
+    }
+
+
+
+    /*---------
+        Why
+    ---------*/
+    .why .grid_row
+    {
+        --offset_h: var(--inner_gap);
+        --offset_v: var(--inner_gap);
+        --count_per_line: 3;
+    }
+
+
+    .why .item.tablet_hide
+    {
+        display: none;
+    }
+
+
+
+    /*------------------
+        Need to know
+    ------------------*/
+    .need_to_know .grid_row
+    {
+        --offset_h: var(--zero_px);
+        --offset_v: var(--inner_gap);
+        --count_per_line: 1;
+    }
+
+
+    .need_to_know .section
+    {
+        display: flex;
+        align-content: stretch;
+        align-items: stretch;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+
+    .need_to_know .section .info
+    {
+        width: calc(50% - var(--inner_gap));
+        min-height: 270px;
+    }
+
+
+    .need_to_know .section .link
+    {
+        margin-bottom: 0;
+    }
+
+
+    .need_to_know .section .image
+    {
+        width: calc(50% - var(--inner_gap));
+        margin: 0;
+
+        aspect-ratio: initial;
+    }
+
+
+
+    /*------------------
+        For everyone
+    ------------------*/
+    .for_everyone .block_head .title
+    {
+        width: 100%;
+    }
+
+
+    .for_everyone .block_head .desc
+    {
+        width: 531px;
+        max-width: 100%;
+    }
+
+
+    .for_everyone .grid_row
+    {
+        --count_per_line: 2;
+    }
+
+
+
+    /*-------------
+        Gallery
+    -------------*/
+    .gallery .head
+    {
+        align-content: flex-end;
+        align-items: flex-end;
+    }
+
+
+    .gallery .head .block_head
+    {
+        width: 531px;
+        max-width: 100%;
+    }
+
+
+
+    /*----------
+        Team
+    ----------*/
+    .team .block_head
+    {
+        margin-bottom: var(--inner_gap_s);
+    }
+
+
+    .team .info
+    {
+        display: flex;
+        align-content: flex-start;
+        align-items: flex-start;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+
+        width: 100%;
+        margin-bottom: var(--block_head_offset);
+    }
+
+
+    .team .text_block
+    {
+        width: 367px;
+        max-width: 100%;
+    }
+
+
+    .team .swiper
+    {
+        width: 100%;
+    }
+
+
+
+    /*----------------
+        Advantages
+    ----------------*/
+    .advantages .data
+    {
+        width: 100%;
+    }
+
+
+    .advantages .item
+    {
+        min-height: 230px;
+    }
+
+
+    .advantages .image
+    {
+        width: 100%;
+        height: 500px;
+        margin-top: var(--inner_gap_b);
+    }
+
+
+    .advantages .image img
+    {
+        object-position: 50% 33.333%;
+    }
+
+
+
+    /*--------------
+        Articles
+    --------------*/
+    .articles .block_head .title
+    {
+        width: 100%;
+    }
+
+
+    .articles .block_head .desc
+    {
+        width: 427px;
+        max-width: 100%;
+    }
+
+
+    .articles .swiper-controls
+    {
+        display: flex;
+    }
+
+
+
+    /*-------------------
+        Contacts info
+    -------------------*/
+    .contacts_info .data
+    {
+        width: 368px;
+    }
+
+
+
+    /*------------
+        Footer
+    ------------*/
+    footer
+    {
+        margin-bottom: 28px;
+    }
+
+
+    footer:before
+    {
+        left: var(--cont_padding);
+
+        margin-left: 0;
+    }
+
+
+    footer:after
+    {
+        right: var(--cont_padding);
+
+        margin-right: 0;
+    }
+
+
+
+    footer .col
+    {
+        padding-inline: var(--inner_gap);
+    }
+
+
+
+    footer .menu
+    {
+        margin-left: 68px;
+
+        gap: 34px;
+    }
+
+
+
+    footer .contacts
+    {
+        align-self: flex-end;
+        order: 2;
+
+        width: fit-content;
+    }
+
+
+    footer .contacts + .contacts
+    {
+        order: 1;
+
+        margin-right: auto;
+        margin-left: 0;
+    }
+
+
+
+    footer .copyright
+    {
+        padding-inline: var(--inner_gap);
+    }
+
+
+
+    footer .links
+    {
+        padding-inline: var(--inner_gap);
+    }
+
+
+    footer .links > *
+    {
+        width: 100%;
+    }
+}
