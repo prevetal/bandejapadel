@@ -19,6 +19,38 @@
 
 
 
+    /*---------------
+        Accordion
+    ---------------*/
+    .accordion_item .head
+    {
+        padding-block: var(--inner_gap);
+    }
+
+
+    .accordion_item .head .title
+    {
+        width: calc(100% - 56px);
+
+        font-size: var(--font_size);
+        line-height: calc(100% + 4px);
+    }
+
+
+    .accordion_item .text_block
+    {
+        width: calc(100% - 35px);
+    }
+
+
+    .accordion_item .data
+    {
+        margin-top: -10px;
+        padding-bottom: var(--inner_gap);
+    }
+
+
+
     /*------------
         Header
     ------------*/
@@ -77,6 +109,12 @@
     }
 
 
+    .first_section .data.mob_small
+    {
+        min-height: 420px;
+    }
+
+
     .first_section .title span
     {
         margin-top: 0;
@@ -93,6 +131,19 @@
     .first_section .desc br
     {
         display: none;
+    }
+
+
+    .first_section .exp
+    {
+        position: relative;
+        bottom: 0;
+
+        width: 246px;
+        margin-top: 60px;
+
+        font-size: var(--font_size_s);
+        line-height: calc(100% + 6px);
     }
 
 
@@ -145,6 +196,14 @@
     .about_info .image img
     {
         width: 250px;
+    }
+
+
+    .about_info .image .author
+    {
+        width: 250px;
+
+        text-align: center;
     }
 
 
@@ -453,6 +512,134 @@
         margin-top: var(--inner_gap);
 
         border: none;
+    }
+
+
+
+    /*-------------
+        History
+    -------------*/
+    .history .data
+    {
+        width: 100%;
+        padding-inline: 0;
+
+        border: none;
+    }
+
+
+    .history .image
+    {
+        width: 100%;
+        padding-inline: 40px;
+
+        border: none;
+    }
+
+
+    .history .image:before
+    {
+        position: absolute;
+        top: 0;
+        left: 50%;
+
+        display: block;
+
+        width: 100vw;
+        height: 1px;
+
+        content: '';
+        transform: translateX(-50%);
+
+        background: rgba(154, 178, 139, .20);
+    }
+
+
+    .history .image img
+    {
+        width: 250px;
+    }
+
+
+
+    /*----------------
+        Game rules
+    ----------------*/
+    .game_rules .block_head
+    {
+        text-align: left;
+    }
+
+
+    .game_rules .section
+    {
+        padding-block: 30px;
+    }
+
+
+    .game_rules .features
+    {
+        font-size: var(--font_size_s);
+        line-height: calc(100% + 6px);
+    }
+
+
+    .game_rules .features > *
+    {
+        flex-wrap: wrap;
+
+        gap: 2px;
+    }
+
+
+    .game_rules .features .label
+    {
+        width: 100%;
+
+        font-weight: 600;
+    }
+
+
+
+    .game_rules .list
+    {
+        font-size: var(--font_size_s);
+        line-height: calc(100% + 6px);
+    }
+
+
+    .game_rules .list > *
+    {
+        white-space: normal;
+    }
+
+
+
+    .game_rules .accordion
+    {
+        margin-top: 40px;
+    }
+
+
+
+    /*----------------------
+        Tech. techniques
+    ----------------------*/
+    .tech_techniques .image img
+    {
+        height: 370px;
+    }
+
+
+    .tech_techniques .item
+    {
+        padding: var(--inner_gap);
+    }
+
+
+    .tech_techniques .item .name
+    {
+        font-size: var(--font_size);
     }
 
 

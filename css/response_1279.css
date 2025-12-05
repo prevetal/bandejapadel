@@ -16,6 +16,16 @@
 
 
 
+    /*--------------------
+        Accordion item
+    --------------------*/
+    .accordion_item .text_block
+    {
+        width: 598px;
+    }
+
+
+
     /*------------
         Header
     ------------*/
@@ -72,6 +82,12 @@
     }
 
 
+    .first_section .data.mob_small
+    {
+        min-height: 438px;
+    }
+
+
     .first_section .grid_row
     {
         --offset_h: var(--cont_padding);
@@ -107,6 +123,8 @@
         padding-inline: 0 40px;
 
         border-left: none;
+
+        gap: var(--inner_gap_s);
     }
 
 
@@ -334,6 +352,101 @@
     .contacts_info .data
     {
         width: 368px;
+    }
+
+
+
+    /*-------------
+        History
+    -------------*/
+    .history .grid_row
+    {
+        --offset_h: var(--zero_px);
+        --offset_v: var(--zero_px);
+    }
+
+
+    .history .image
+    {
+        order: 2;
+
+        width: 290px;
+        min-height: 0;
+        padding-block: 40px;
+        padding-inline: 0 40px;
+
+        border-left: none;
+
+        gap: var(--inner_gap_s);
+    }
+
+
+    .history .data
+    {
+        width: calc(100% - 290px);
+        min-height: 0;
+        padding-block: 50px 40px;
+        padding-inline: 40px 80px;
+
+        border-right: none;
+    }
+
+
+
+    /*----------------
+        Game rules
+    ----------------*/
+    .game_rules .section
+    {
+        width: 100%;
+        padding-block: var(--block_padding) var(--inner_gap_b);
+
+        border: none;
+    }
+
+
+    .game_rules .section + .section
+    {
+        padding-block: var(--inner_gap_b) var(--block_padding);
+
+        border: none;
+    }
+
+
+    .game_rules .section .title
+    {
+        margin-bottom: var(--inner_gap);
+    }
+
+
+
+    /*----------------------
+        Tech. techniques
+    ----------------------*/
+    .tech_techniques .grid_row
+    {
+        --offset_v: calc(var(--inner_gap_b) * 2);
+        --count_per_line: 1;
+    }
+
+
+    .tech_techniques .data
+    {
+        order: 2;
+    }
+
+
+    .tech_techniques .item .desc
+    {
+        width: 600px;
+    }
+
+
+    .tech_techniques .image img
+    {
+        height: 400px;
+
+        object-fit: cover;
     }
 
 
